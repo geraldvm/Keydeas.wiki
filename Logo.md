@@ -1,7 +1,7 @@
 # Logo
 **Diseñadora:** Karen Centeno G.
 
-**Descripción:** Actualización de logo y topografía.
+**Descripción:** Actualización de logo y tipografía.
 
 ***
 
